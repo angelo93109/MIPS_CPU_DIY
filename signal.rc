@@ -1,0 +1,273 @@
+Magic 271485
+Revision Verdi_X-2025.06
+
+; Window Layout <x> <y> <width> <height> <signalwidth> <valuewidth>
+viewPort 0 11 955 178 209 65
+
+; File list:
+; openDirFile [-d delimiter] [-s time_offset] [-rf auto_bus_rule_file] path_name file_name
+openDirFile -d / "" "/remote/us01home50/yenchieh/CPU_DIY/Angelo_CPU/novas.fsdb"
+
+; file time scale:
+; fileTimeScale ### s|ms|us|ns|ps
+
+; signal spacing:
+signalSpacing 5
+
+; windowTimeUnit is used for zoom, cursor & marker
+; waveform viewport range
+zoom 0.000000 593.959259
+cursor 0.000000
+marker 0.000000
+
+; user define markers
+; userMarker time_pos marker_name color linestyle
+; visible top row signal index
+top 199
+; marker line index
+markerPos 201
+
+; event list
+; addEvent event_name event_expression
+; curEvent event_name
+
+
+
+COMPLEX_EVENT_BEGIN
+
+
+COMPLEX_EVENT_END
+
+
+
+; toolbar current search type
+; curSTATUS search_type
+curSTATUS ByChange
+
+
+addGroup "G1"
+activeDirFile "" "/remote/us01home50/yenchieh/CPU_DIY/Angelo_CPU/novas.fsdb"
+addSignal -h 15 /openmips_min_sopc_tb/openmips_min_sopc0/openmips0/clk
+addSignal -h 15 -holdScope rst
+addSignal -h 15 -UNSIGNED -HEX -holdScope rom_data_i[31:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope rom_addr_o[31:0]
+addSignal -h 15 -holdScope rom_ce_o
+addSignal -h 15 -UNSIGNED -HEX -holdScope pc[31:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope id_pc_i[31:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope id_inst_i[31:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope id_aluop_o[7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope id_alusel_o[2:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope id_reg1_o[31:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope id_reg2_o[31:0]
+addSignal -h 15 -holdScope id_wreg_o
+addSignal -h 15 -UNSIGNED -HEX -holdScope id_wd_o[4:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope ex_aluop_i[7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope ex_alusel_i[2:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope ex_reg1_i[31:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope ex_reg2_i[31:0]
+addSignal -h 15 -holdScope ex_wreg_i
+addSignal -h 15 -UNSIGNED -HEX -holdScope ex_wd_i[4:0]
+addSignal -h 15 -holdScope ex_wreg_o
+addSignal -h 15 -UNSIGNED -HEX -holdScope ex_wd_o[4:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope ex_wdata_o[31:0]
+addSignal -h 15 -holdScope mem_wreg_i
+addSignal -h 15 -UNSIGNED -HEX -holdScope mem_wd_i[4:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope mem_wdata_i[31:0]
+addSignal -h 15 -holdScope mem_wreg_o
+addSignal -h 15 -UNSIGNED -HEX -holdScope mem_wd_o[4:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope mem_wdata_o[31:0]
+addSignal -h 15 -holdScope wb_wreg_i
+addSignal -h 15 -UNSIGNED -HEX -holdScope wb_wd_i[4:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope wb_wdata_i[31:0]
+addSignal -h 15 -holdScope reg1_read
+addSignal -h 15 -holdScope reg2_read
+addSignal -h 15 -UNSIGNED -HEX -holdScope reg1_data[31:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope reg2_data[31:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope reg1_addr[4:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope reg2_addr[4:0]
+addSignal -h 15 /openmips_min_sopc_tb/openmips_min_sopc0/openmips0/pc_reg0/clk
+addSignal -h 15 -holdScope rst
+addSignal -h 15 -UNSIGNED -HEX -holdScope pc[31:0]
+addSignal -h 15 -holdScope ce
+addSignal -h 15 /openmips_min_sopc_tb/openmips_min_sopc0/openmips0/if_id0/clk
+addSignal -h 15 -holdScope rst
+addSignal -h 15 -UNSIGNED -HEX -holdScope if_pc[31:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope if_inst[31:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope id_pc[31:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope id_inst[31:0]
+addSignal -h 15 /openmips_min_sopc_tb/openmips_min_sopc0/openmips0/id0/rst
+addSignal -h 15 -UNSIGNED -HEX -holdScope pc_i[31:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope inst_i[31:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope reg1_data_i[31:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope reg2_data_i[31:0]
+addSignal -h 15 -holdScope reg1_read_o
+addSignal -h 15 -holdScope reg2_read_o
+addSignal -h 15 -UNSIGNED -HEX -holdScope reg1_addr_o[4:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope reg2_addr_o[4:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope aluop_o[7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope alusel_o[2:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope reg1_o[31:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope reg2_o[31:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope wd_o[4:0]
+addSignal -h 15 -holdScope wreg_o
+addSignal -h 15 /openmips_min_sopc_tb/openmips_min_sopc0/openmips0/regfile1/clk
+addSignal -h 15 -holdScope rst
+addSignal -h 15 -holdScope we
+addSignal -h 15 -UNSIGNED -HEX -holdScope waddr[4:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope wdata[31:0]
+addSignal -h 15 -holdScope re1
+addSignal -h 15 -UNSIGNED -HEX -holdScope raddr1[4:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope rdata1[31:0]
+addSignal -h 15 -holdScope re2
+addSignal -h 15 -UNSIGNED -HEX -holdScope raddr2[4:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope rdata2[31:0]
+addSignal -h 15 /openmips_min_sopc_tb/openmips_min_sopc0/openmips0/id_ex0/clk
+addSignal -h 15 -holdScope rst
+addSignal -h 15 -UNSIGNED -HEX -holdScope id_aluop[7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope id_alusel[2:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope id_reg1[31:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope id_reg2[31:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope id_wd[4:0]
+addSignal -h 15 -holdScope id_wreg
+addSignal -h 15 -UNSIGNED -HEX -holdScope ex_aluop[7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope ex_alusel[2:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope ex_reg1[31:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope ex_reg2[31:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope ex_wd[4:0]
+addSignal -h 15 -holdScope ex_wreg
+addSignal -h 15 /openmips_min_sopc_tb/openmips_min_sopc0/openmips0/ex0/rst
+addSignal -h 15 -UNSIGNED -HEX -holdScope aluop_i[7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope alusel_i[2:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope reg1_i[31:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope reg2_i[31:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope wd_i[4:0]
+addSignal -h 15 -holdScope wreg_i
+addSignal -h 15 -UNSIGNED -HEX -holdScope wd_o[4:0]
+addSignal -h 15 -holdScope wreg_o
+addSignal -h 15 -UNSIGNED -HEX -holdScope wdata_o[31:0]
+addSignal -h 15 /openmips_min_sopc_tb/openmips_min_sopc0/openmips0/ex_mem0/clk
+addSignal -h 15 -holdScope rst
+addSignal -h 15 -UNSIGNED -HEX -holdScope ex_wd[4:0]
+addSignal -h 15 -holdScope ex_wreg
+addSignal -h 15 -UNSIGNED -HEX -holdScope ex_wdata[31:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope mem_wd[4:0]
+addSignal -h 15 -holdScope mem_wreg
+addSignal -h 15 -UNSIGNED -HEX -holdScope mem_wdata[31:0]
+addSignal -h 15 /openmips_min_sopc_tb/openmips_min_sopc0/openmips0/mem0/rst
+addSignal -h 15 -UNSIGNED -HEX -holdScope wd_i[4:0]
+addSignal -h 15 -holdScope wreg_i
+addSignal -h 15 -UNSIGNED -HEX -holdScope wdata_i[31:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope wd_o[4:0]
+addSignal -h 15 -holdScope wreg_o
+addSignal -h 15 -UNSIGNED -HEX -holdScope wdata_o[31:0]
+addSignal -h 15 /openmips_min_sopc_tb/openmips_min_sopc0/openmips0/mem_wb0/clk
+addSignal -h 15 -holdScope rst
+addSignal -h 15 -UNSIGNED -HEX -holdScope mem_wd[4:0]
+addSignal -h 15 -holdScope mem_wreg
+addSignal -h 15 -UNSIGNED -HEX -holdScope mem_wdata[31:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope wb_wd[4:0]
+addSignal -h 15 -holdScope wb_wreg
+addSignal -h 15 -UNSIGNED -HEX -holdScope wb_wdata[31:0]
+addSignal -expanded -h 15 /openmips_min_sopc_tb/openmips_min_sopc0/openmips0/regfile1/regs[0:31]
+addSignal -h 15 -UNSIGNED -HEX -holdScope regs[0][31:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope regs[1][31:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope regs[2][31:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope regs[3][31:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope regs[4][31:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope regs[5][31:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope regs[6][31:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope regs[7][31:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope regs[8][31:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope regs[9][31:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope regs[10][31:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope regs[11][31:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope regs[12][31:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope regs[13][31:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope regs[14][31:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope regs[15][31:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope regs[16][31:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope regs[17][31:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope regs[18][31:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope regs[19][31:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope regs[20][31:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope regs[21][31:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope regs[22][31:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope regs[23][31:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope regs[24][31:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope regs[25][31:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope regs[26][31:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope regs[27][31:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope regs[28][31:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope regs[29][31:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope regs[30][31:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope regs[31][31:0]
+addSignal -h 15 /openmips_min_sopc_tb/openmips_min_sopc0/openmips0/id0/wreg_o
+addSignal -h 15 -holdScope wreg_o
+addSignal -h 15 -holdScope wreg_o
+addSignal -h 15 -UNSIGNED -HEX -holdScope op[4:0]
+addSubGroup "mem_wb0"
+addSignal -h 15 /openmips_min_sopc_tb/openmips_min_sopc0/openmips0/mem_wb0/clk
+addSignal -h 15 -holdScope rst
+addSignal -h 15 -UNSIGNED -HEX -holdScope mem_wd[4:0]
+addSignal -h 15 -holdScope mem_wreg
+addSignal -h 15 -UNSIGNED -HEX -holdScope mem_wdata[31:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope wb_wd[4:0]
+addSignal -h 15 -holdScope wb_wreg
+addSignal -h 15 -UNSIGNED -HEX -holdScope wb_wdata[31:0]
+addSubGroup "mem0"
+addSignal -h 15 /openmips_min_sopc_tb/openmips_min_sopc0/openmips0/mem0/rst
+addSignal -h 15 -UNSIGNED -HEX -holdScope wd_i[4:0]
+addSignal -h 15 -holdScope wreg_i
+addSignal -h 15 -UNSIGNED -HEX -holdScope wdata_i[31:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope wd_o[4:0]
+addSignal -h 15 -holdScope wreg_o
+addSignal -h 15 -UNSIGNED -HEX -holdScope wdata_o[31:0]
+addSubGroup "ex_mem0"
+addSignal -h 15 /openmips_min_sopc_tb/openmips_min_sopc0/openmips0/ex_mem0/clk
+addSignal -h 15 -holdScope rst
+addSignal -h 15 -UNSIGNED -HEX -holdScope ex_wd[4:0]
+addSignal -h 15 -holdScope ex_wreg
+addSignal -h 15 -UNSIGNED -HEX -holdScope ex_wdata[31:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope mem_wd[4:0]
+addSignal -h 15 -holdScope mem_wreg
+addSignal -h 15 -UNSIGNED -HEX -holdScope mem_wdata[31:0]
+addSubGroup "ex0"
+addSignal -h 15 /openmips_min_sopc_tb/openmips_min_sopc0/openmips0/ex0/rst
+addSignal -h 15 -UNSIGNED -HEX -holdScope aluop_i[7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope alusel_i[2:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope reg1_i[31:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope reg2_i[31:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope wd_i[4:0]
+addSignal -h 15 -holdScope wreg_i
+addSignal -h 15 -UNSIGNED -HEX -holdScope wd_o[4:0]
+addSignal -h 15 -holdScope wreg_o
+addSignal -h 15 -UNSIGNED -HEX -holdScope wdata_o[31:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope logicout[31:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope aluop_i[7:0]
+addSignal -h 15 -UNSIGNED -HEX /openmips_min_sopc_tb/openmips_min_sopc0/openmips0/ex_aluop_i[7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope ex_aluop_i[7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope id_aluop_o[7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope id_alusel_o[2:0]
+endSubGroup "ex0"
+endSubGroup "ex_mem0"
+endSubGroup "mem0"
+endSubGroup "mem_wb0"
+addGroup "G2"
+
+; getSignalForm Scope Hierarchy Status
+; active file of getSignalForm
+activeDirFile "" "/remote/us01home50/yenchieh/CPU_DIY/Angelo_CPU/novas.fsdb"
+
+GETSIGNALFORM_SCOPE_HIERARCHY_BEGIN
+getSignalForm close
+
+"/openmips_min_sopc_tb"
+
+SCOPE_LIST_BEGIN
+"/openmips_min_sopc_tb"
+"/openmips_min_sopc_tb/openmips_min_sopc0"
+SCOPE_LIST_END
+
+GETSIGNALFORM_SCOPE_HIERARCHY_END
+
+
